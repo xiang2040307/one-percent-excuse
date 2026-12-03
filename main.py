@@ -9,7 +9,7 @@ import stat
 
 EXCUSE = (
     "I stretched one percent into forty minutes so you could hit save "
-    "— you opened another tab instead, so I’m taking your unsaved "
+    "\u2014 you opened another tab instead, so I\u2019m taking your unsaved "
     "document with me."
 )
 
